@@ -47,6 +47,3 @@ The dataset contains:
 Data Analyst | Power BI | Excel | SQL | Python
 
 
-## 👤 Author
-**Uday Vilas**  
-Data Analyst | Power BI | Excel | SQL | Python
